@@ -1,17 +1,17 @@
 {
   "username": "rathod-ramraj",
-  "generated_at": "2026-11-28T15:36:03Z",
+  "generated_at": "2026-11-29T15:38:28Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 896,
-  "active_days": 195,
+  "total_contributions": 891,
+  "active_days": 194,
   "avg_per_active_day": 4.6,
   "current_streak": {
-    "length": 50,
+    "length": 51,
     "start": "2026-10-10",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
     "length": 104,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 8
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 108
+      "total": 111
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 6,
-      "level": 2
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1929,7 +1894,12 @@
     },
     {
       "date": "2026-11-28",
-      "count": 5,
+      "count": 7,
+      "level": 2
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1,
       "level": 1
     }
   ]
